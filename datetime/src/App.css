@@ -1,0 +1,42 @@
+body {
+  background-color: blueviolet;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.Body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  top: 230px;
+}
+
+.interior {
+  background-color: rgb(212, 206, 198);
+  width: 400px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: 500px;
+  box-shadow: 10px 10px 5px rgb(80, 78, 76);
+}
+
+.heading {
+  color: rgb(243, 120, 5);
+  letter-spacing: 2px;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 20px;
+}
+
+.date {
+  color: black;  
+}
+
+.month {
+  color: rgb(69, 107, 164);
+}

@@ -1,0 +1,42 @@
+body {
+    background-color: rgb(228, 173, 105);
+}
+
+h1 {
+    text-align: center;
+    background-color: rgb(191, 194, 88);
+    width: 500px;
+    margin-left: 500px;
+    height: 50px;
+    border-radius: 30px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.tableform {
+    display: flex;
+    justify-content: center;
+}
+
+.table tr td{
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-family:cursive;
+    border: 2px solid black;
+    padding: 20px;
+}
+.Input {
+    margin-top: 50px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.CloudImage {
+    width: 30px;
+}

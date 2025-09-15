@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "react-router-dom": "^7.1.5",
+    "vite": "^6.0.7"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}

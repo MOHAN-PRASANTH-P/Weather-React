@@ -1,0 +1,57 @@
+.Product-Items {
+    width: 200px;
+    height: 300px;
+    border: 1px solid rgb(129, 211, 188);
+    margin-top: 50px;
+}
+
+.Product-Items .img {
+    width: 100%;
+    height: 150px;
+}
+
+.Product-Items .img:hover {
+    cursor: pointer;
+}
+
+.Product-Items .img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.removebutton {
+    background-color: rgb(217, 73, 73) !important;
+}
+
+.details {
+    padding:10px;
+}
+
+.Product-Items .details h3 {
+    margin-top: 0px;
+    font-weight: 900;
+    font-size: 15px;
+    letter-spacing: 0.4px;
+}
+
+.details p {
+    margin-top: 0px;
+    color: #443d3d;
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.details button {
+    margin-top: 0px;
+    border: none;
+    padding: 5px 10px;
+    background-color: teal;
+    border-radius: 5px;
+    color: #fff;
+}
+
+.details button:hover {
+    background-color: rgb(13, 104, 107);
+    cursor: pointer;
+}
